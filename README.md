@@ -1,2 +1,0 @@
-# Nexa
-Nexa Messenger Project
